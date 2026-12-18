@@ -12,3 +12,158 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+
+:root {
+    --orange-500: hsl(25, 97%, 53%);
+
+    --white: hsl(0, 100%, 100%);
+    --gray-500: hsl(217, 12%, 63%);
+    --gray-900: hsl(213, 19%, 18%);
+    --gray-950: hsl(216, 12%, 8%);
+
+    --gray-button: hsl(213, 19%, 22%);
+
+    --font-family: "Overpass", sans-serif;
+    --font-weightLight: 500;
+    --font-weightHeavy: 700;
+}
+
+
+body{
+    background-color: var(--gray-950);
+    font-family: var(--font-family);
+    font-size: .95rem;
+}
+
+main{
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 450px;
+    height: auto;
+    background-color: var(--gray-900);
+    padding: 1.8rem;
+    border-radius: 2rem;
+}
+
+
+.icon-img img{
+    background-color: var(--gray-button);
+    padding: .95rem;
+    border-radius: 50%;
+    display: block;
+}
+
+fieldset{
+    border: none;
+    margin: 2.5rem 0;
+}
+
+fieldset legend,
+.container-tks h1{
+    margin-bottom: .5rem;
+    font-size: 2rem;
+    color: var(--white);
+    font-weight: var(--font-weightLight);
+}
+
+fieldset p,
+.container-tks p{
+    color: var(--gray-500);
+    line-height: 24px;
+}
+
+.rating-radio{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.rating-options label{
+    margin-top: 1.5rem
+}
+
+.rating-options input {
+    position: absolute;
+    opacity: 0;
+}
+
+.rating-options label span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--gray-button);
+    color: var(--gray-500);
+    cursor: pointer;
+}
+
+.rating-options input:checked + span {
+    background-color: var(--white);
+    color: var(--gray-950);
+}
+
+.rating-options label:hover span {
+    background-color: var(--orange-500);
+    color: var(--gray-950);
+}
+
+button{
+    background-color: var(--orange-500);
+    border: none;
+    outline: none;
+    color: var(--gray-950);
+    padding: .5rem;
+    width: 100%;
+    border-radius: 3rem;
+    padding: 1rem;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: var(--font-weightHeavy);
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: var(--white);
+}
+
+
+
+/* THANK-YOU PAGE */
+.container-tks{
+    text-align: center;
+}
+
+
+.tks-rating{
+    margin: 2.5rem 0;
+    color: var(--orange-500);
+    background-color: var(--gray-button);
+    display: inline-block;
+    padding: .5rem 1.2rem;
+    border-radius: 1.5rem;
+}
+
+.container-tks h1{
+    color: var(--white);
+}
+
+
+
+footer{
+    background-color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+

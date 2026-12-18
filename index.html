@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,40 +16,67 @@
 
     <title>Frontend Mentor | Interactive rating component</title>
 
-    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
 </head>
 
 <body>
 
-    <!-- Rating state start
+    <main>
+        <div class="container">
+            <div class="icon-img">
+                <img src="./assets/images/icon-star.svg" alt="icon-star">
+            </div>
 
-    How did we do?
+            <form action="#" class="rating-form">
+                <fieldset class="rating-options">
 
-    Please let us know how we did with your support request. All feedback is appreciated
-    to help us improve our offering!
+                    <legend>How did we do?</legend>
 
-    1 2 3 4 5
+                    <p>
+                        Please let us know how we did with your support request. All feedback is appreciated
+                        to help us improve our offering!
+                    </p>
 
-    Submit
+                    <div class="rating-radio">
+                        <label>
+                            <input type="radio" name="rating" value="1">
+                            <span>1</span>
+                        </label>
 
-    Rating state end
+                        <label>
+                            <input type="radio" name="rating" value="2">
+                            <span>2</span>
+                        </label>
 
-    Thank you state start
+                        <label>
+                            <input type="radio" name="rating" value="3">
+                            <span>3</span>
+                        </label>
 
-    You selected Add rating here out of 5
+                        <label>
+                            <input type="radio" name="rating" value="4">
+                            <span>4</span>
+                        </label>
 
-    Thank you!
+                        <label>
+                            <input type="radio" name="rating" value="5">
+                            <span>5</span>
+                        </label>
+                    </div>
+                </fieldset>
+                <button type="submit">submit</button>
+            </form>
+        </div>
+    </main>
 
-    We appreciate you taking the time to give a rating. If you ever need more support,
-    don’t hesitate to get in touch!
 
-    Thank you state end -->
-
-
-    <!-- <footer class="attribution">
+    <footer class="attribution">
         Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-        Coded by <a href="#">Your Name Here</a>.
-    </footer> -->
+        Coded by <a href="https://github.com/Dev-jaoo/Interactive-rating-component" target="_blank">João</a>.
+    </footer>
+
+
+    <script src="./assets/scripts/script.js"></script>
+
 </body>
 
 </html>
